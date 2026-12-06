@@ -23,7 +23,7 @@ repository               : "zyuqing1125/zyuqing1125.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "https://zyuqing1125.github.io/files/Weixin Image_20261123203855_37_154.jpg"
   name             : "Yuqing Zhou"
   pronouns         : "she/her"  
   bio              : "PhD student in Statistics"
@@ -35,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # Your Google Scholar profile URL
+  googlescholar    : "https://scholar.google.com/citations?hl=en&user=-4ekPYgAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # Your ORCID profile URL
