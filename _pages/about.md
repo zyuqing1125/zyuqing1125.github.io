@@ -7,9 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student in Statistics at the University of Michigan, advised by Professors [Xuming He](https://artsci.washu.edu/faculty-staff/xuming-he) and [Kean Ming Tan](https://www.keanmingtan.com/). I expect to receive my PhD in August 2027. Before coming to Michigan, I earned my B.S. in Statistics from the University of Science and Technology of China (USTC) in 2022.
-
-My research focuses on adaptive design, subgroup analysis, and reinforcement learning. I study how to estimate treatment effects when a trial uses patient characteristics to assign treatments or uses early outcomes to select a treatment for further study.
+I am a PhD student in Statistics at the University of Michigan, advised by Professors [Xuming He](https://artsci.washu.edu/faculty-staff/xuming-he) and [Kean Ming Tan](https://www.keanmingtan.com/). I expect to receive my PhD in August 2027. Before coming to Michigan, I earned my B.S. in Statistics from the University of Science and Technology of China (USTC) in 2022. My research focuses on adaptive design, subgroup analysis, and reinforcement learning.
 
 ## Selected Works
 
