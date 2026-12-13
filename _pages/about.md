@@ -15,7 +15,7 @@ I am a PhD student in Statistics at the University of Michigan, advised by Profe
   **Yuqing Zhou**, Kean Ming Tan, and Xuming He. Accepted for publication in the *Journal of the American Statistical Association* (2026).
 
 - **Inference for the Covariate-Adaptive Randomization in a Two-Stage Design**  
-  **Yuqing Zhou**, Kean Ming Tan, and Xuming He. Manuscript (2025). Under major revision at *Statistica Sinica*.
+  **Yuqing Zhou**, Kean Ming Tan, and Xuming He. Manuscript (2025). Under minor revision at *Statistica Sinica*.
 
 - **Inference on the Best Policies with Many Covariates**  
   Waverly Wei, **Yuqing Zhou**, Zeyu Zheng, and Jingshen Wang. *Journal of Econometrics*, 239(2), 105460 (2024). Waverly Wei and I share first authorship. [Article](https://doi.org/10.1016/j.jeconom.2022.06.013) · [Preprint](https://arxiv.org/abs/2206.11868)
